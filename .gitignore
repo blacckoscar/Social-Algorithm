@@ -1,0 +1,5 @@
+/data/
+*.db
+*.exe
+.env
+.DS_Store
